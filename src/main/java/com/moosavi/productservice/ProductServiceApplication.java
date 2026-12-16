@@ -1,4 +1,4 @@
-package com.moosavi.product_service;
+package com.moosavi.productservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
