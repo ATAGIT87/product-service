@@ -26,6 +26,7 @@
         <spring-cloud.version>2026.0.1</spring-cloud.version>
     </properties>
 
+
     <!-- Dependency Management -->
     <dependencyManagement>
         <dependencies>
@@ -128,6 +129,11 @@
             <scope>test</scope>
         </dependency>
 
+        <dependency>
+            <groupId>org.springframework.kafka</groupId>
+            <artifactId>spring-kafka</artifactId>
+        </dependency>
+        
     </dependencies>
 
     <!-- Build Configuration -->
